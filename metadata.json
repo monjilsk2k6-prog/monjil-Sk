@@ -1,0 +1,5 @@
+{
+  "name": "IndiaNum - Mobile Number Lookup",
+  "description": "A SaaS-style landing page and tool for Indian mobile number information lookup, providing legal public metadata like operator, circle, and spam risk score.",
+  "requestFramePermissions": []
+}
